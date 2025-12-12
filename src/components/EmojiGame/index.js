@@ -69,7 +69,7 @@ class EmojiGame extends Component {
   getShuffledEmojisList = () => {
     const {emojisList} = this.props
 
-    return emojisList.sort(() => Math.random() - 0.5)
+    return [...emojisList].sort(() => Math.random() - 0.5)
   }
   renderEmojisList = () => {
     const shuffledEmojisList = this.getShuffledEmojisList()
